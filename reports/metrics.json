@@ -1,0 +1,32 @@
+{
+  "eda": {
+    "n_rows": 20640,
+    "n_cols": 9,
+    "missing": 0
+  },
+  "evaluation": {
+    "best_model": "HistGradientBoosting",
+    "models": {
+      "Ridge": {
+        "rmse": 0.7456,
+        "mae": 0.5332,
+        "r2": 0.5758
+      },
+      "RandomForest": {
+        "rmse": 0.5073,
+        "mae": 0.3312,
+        "r2": 0.8036
+      },
+      "ExtraTrees": {
+        "rmse": 0.5079,
+        "mae": 0.3303,
+        "r2": 0.8031
+      },
+      "HistGradientBoosting": {
+        "rmse": 0.4918,
+        "mae": 0.3317,
+        "r2": 0.8155
+      }
+    }
+  }
+}
